@@ -1,0 +1,3 @@
+interface:
+  display_name: "Task Handoff"
+  short_description: "Summarize current work for a fresh Codex conversation"

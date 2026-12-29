@@ -1,6 +1,9 @@
 # Agentic Workflows
 
-Personal Codex marketplace containing reusable GitHub planning and issue-refinement skills.
+This repository includes a Codex marketplace for GitHub planning and a
+[standalone Codex setup](codex/README.md) with seven agent roles, nine
+development skills and an optional session hook. Install either or both.
+The marketplace commands below install only the planning plugin.
 
 ## Included skills
 

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Clean Up Code"
+  short_description: "Simplify code, class responsibilities and APIs"

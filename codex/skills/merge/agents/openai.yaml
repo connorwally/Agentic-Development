@@ -1,0 +1,3 @@
+interface:
+  display_name: "Merge Branch"
+  short_description: "Check and merge a feature into the local default branch"

@@ -1,0 +1,4 @@
+# Merge these defaults into your existing configuration.
+# Set default_subagent_model here if you want to pin an available model.
+[agents]
+default_subagent_reasoning_effort = "medium"

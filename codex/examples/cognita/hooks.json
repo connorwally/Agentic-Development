@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "^(compact|resume|fork|clear)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$HOME/.codex/hooks/cognita.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

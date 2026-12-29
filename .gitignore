@@ -1,0 +1,13 @@
+# Keep local Codex settings, trust decisions and runtime data out of the examples.
+.codex/
+config.toml
+auth.json
+*.sqlite*
+*.db
+*.jsonl
+*.log
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store

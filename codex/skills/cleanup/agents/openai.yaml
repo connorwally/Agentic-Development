@@ -1,0 +1,3 @@
+interface:
+  display_name: "Clean Up Branch"
+  short_description: "Remove merged worktrees and local and remote branches"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Cleanup Sweep"
+  short_description: "Keep a review queue full of tested cleanup PRs"
+  default_prompt: "Use $sweep to keep up to five independent cleanup PRs awaiting review, refill slots as I review them and follow CI on each."
